@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PokéWorld — Pokédex</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pokedex.html" class="active">Pokédex</a></li>
+      <li><a href="contact.html">Become a Trainer</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <header class="header-title">
+      <h1>Starter Pokédex</h1>
+      <p class="lead">A small selection of starter Pokémon from various generations.</p>
+    </header>
+
+    <section aria-labelledby="pokedex-heading">
+      <h2 id="pokedex-heading">Starters</h2>
+
+      <div class="pokedex-grid" aria-live="polite">
+        <!-- 9 cards to demonstrate nth-child -->
+        <article class="poke-card" role="article" aria-label="Bulbasaur">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png" alt="Bulbasaur">
+          <div class="poke-name">Bulbasaur</div>
+          <div class="poke-type">Grass / Poison</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Charmander">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png" alt="Charmander">
+          <div class="poke-name">Charmander</div>
+          <div class="poke-type">Fire</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Squirtle">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" alt="Squirtle">
+          <div class="poke-name">Squirtle</div>
+          <div class="poke-type">Water</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Chikorita">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/152.png" alt="Chikorita">
+          <div class="poke-name">Chikorita</div>
+          <div class="poke-type">Grass</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Cyndaquil">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/155.png" alt="Cyndaquil">
+          <div class="poke-name">Cyndaquil</div>
+          <div class="poke-type">Fire</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Totodile">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/158.png" alt="Totodile">
+          <div class="poke-name">Totodile</div>
+          <div class="poke-type">Water</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Treecko">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/252.png" alt="Treecko">
+          <div class="poke-name">Treecko</div>
+          <div class="poke-type">Grass</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Torchic">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/255.png" alt="Torchic">
+          <div class="poke-name">Torchic</div>
+          <div class="poke-type">Fire</div>
+        </article>
+
+        <article class="poke-card" role="article" aria-label="Mudkip">
+          <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png" alt="Mudkip">
+          <div class="poke-name">Mudkip</div>
+          <div class="poke-type">Water</div>
+        </article>
+      </div>
+
+      <hr class="section-sep">
+
+      <p style="text-align:center">Hover any card to see the lift effect. nth-child styling alternates borders for variety.</p>
+
+    </section>
+  </main>
+</body>
+</html>

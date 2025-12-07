@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PokéWorld — Become a Trainer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pokedex.html">Pokédex</a></li>
+      <li><a href="contact.html" class="active">Become a Trainer</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <header class="header-title">
+      <h1>Become a Trainer</h1>
+      <p class="lead">Sign up and tell us your favorite Pokémon — this is only a demo form (no server).</p>
+    </header>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Trainer Signup</h2>
+
+      <form id="trainer-form" aria-label="Trainer signup form" novalidate>
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Tran Dang Khoa" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="favorite">Favorite Pokémon</label>
+        <select id="favorite" name="favorite" required>
+          <option value="">Choose one...</option>
+          <option>Pikachu</option>
+          <option>Bulbasaur</option>
+          <option>Charmander</option>
+          <option>Squirtle</option>
+          <option>Eeveelutions (Eevee)</option>
+        </select>
+
+        <label for="message">Tell us something about your training goals</label>
+        <textarea id="message" name="message" placeholder="I want to catch them all!" required></textarea>
+
+        <button type="submit">Join PokéWorld</button>
+      </form>
+
+      <div style="margin-top:18px; text-align:center;">
+        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" alt="Pokeball" style="width:110px; border-radius:12px; border:3px solid #fff; padding:6px;">
+      </div>
+
+      <div class="socials" style="margin-top:20px;">
+        <a href="#" aria-label="twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter icon"></a>
+        <a href="#" aria-label="instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram icon"></a>
+        <a href="#" aria-label="github"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub icon"></a>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

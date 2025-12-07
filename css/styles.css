@@ -1,0 +1,225 @@
+/* styles.css - PokéWorld project */
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root{
+  --red:#ef5350;
+  --yellow:#ffeb3b;
+  --dark:#222;
+  --card-bg: #ffffffcc;
+  --glass: rgba(255,255,255,0.25);
+}
+
+/* Body */
+body{
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+  color: var(--dark);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* Skip link: hidden by default, visible on focus */
+.skip-link{
+  position: absolute;
+  left: 1rem;
+  top: -60px;
+  background: #000;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  z-index: 1000;
+  text-decoration: none;
+  transition: top 150ms ease;
+}
+.skip-link:focus {
+  top: 1rem;
+  outline: 3px solid var(--yellow);
+}
+
+/* NAVBAR - flex */
+.navbar {
+  display:flex;
+  justify-content: center;
+  background: linear-gradient(90deg, rgba(0,0,0,0.18), rgba(255,255,255,0.06));
+  padding: 12px;
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  display:inline-block;
+  transition: transform 180ms ease, background 220ms;
+  background: transparent;
+  border: 2px solid transparent;
+}
+.navbar a:hover {
+  transform: translateY(-3px);
+  background: rgba(255,255,255,0.12);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+.navbar a.active {
+  background: linear-gradient(90deg, var(--red), #ff7f50);
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* Container main card */
+.container{
+  max-width: 1000px;
+  margin: 34px auto;
+  padding: 26px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.header-title{
+  text-align: center;
+  margin-bottom: 18px;
+}
+.header-title h1{
+  font-size: 2rem;
+  letter-spacing: 0.6px;
+}
+
+/* Intro paragraph */
+.lead{
+  text-align:center;
+  margin-bottom: 20px;
+  color:#333;
+}
+
+/* Grid for Pokédex */
+.pokedex-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+/* Card style for Pokemon */
+.poke-card{
+  background: linear-gradient(180deg, #fff 0%, #f8f8ff 100%);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  border: 3px solid rgba(0,0,0,0.06); /* box model - border */
+  transition: transform 220ms ease, box-shadow 220ms;
+}
+.poke-card img{
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  padding: 8px; /* box model - padding */
+  border-radius: 12px; /* box model - border-radius */
+  border: 3px solid var(--red);
+  background: white;
+}
+
+/* hover on cards */
+.poke-card:hover{
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+}
+
+/* nth-child example: alternate border color for visual variety */
+.pokedex-grid .poke-card:nth-child(3n+1) img { border-color: #7bd389; } /* green-ish */
+.pokedex-grid .poke-card:nth-child(3n+2) img { border-color: #ffb86b; } /* orange-ish */
+.pokedex-grid .poke-card:nth-child(3n)   img { border-color: #6aa8ff; } /* blue-ish */
+
+/* Details */
+.poke-name{ font-weight:700; margin-top:8px; }
+.poke-type{ font-size:0.9rem; color:#555; margin-top:6px; }
+
+hr.section-sep{
+  margin: 20px 0;
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.12), transparent);
+}
+
+/* Gallery small */
+.gallery{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.gallery img{
+  width:100%;
+  border-radius: 12px;
+  border: 3px solid #fff;
+  padding: 6px;
+  transition: transform 200ms ease, filter 200ms;
+}
+.gallery img:hover{ transform: scale(1.04); filter: saturate(1.15); }
+
+/* Form */
+form {
+  display:flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+label{ font-weight:600; }
+input[type="text"], input[type="email"], select, textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  font-size: 1rem;
+}
+input:focus, textarea:focus, select:focus { outline: 3px solid rgba(102,166,255,0.3); border-color: #66a6ff; }
+textarea{ min-height:120px; resize: vertical; }
+button[type="submit"]{
+  cursor:pointer;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border:none;
+  background: linear-gradient(90deg, #ff7f50, var(--red));
+  color: #fff;
+  font-weight:700;
+  transition: transform 160ms ease, box-shadow 160ms;
+}
+button[type="submit"]:hover{ transform: translateY(-3px); box-shadow: 0 12px 26px rgba(0,0,0,0.18); }
+
+/* Footer / social */
+.socials{
+  display:flex;
+  justify-content:center;
+  gap:14px;
+  margin-top:16px;
+}
+.socials a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:50px; height:50px;
+  border-radius:12px;
+  background: linear-gradient(180deg, #fff, #fff0);
+  border:3px solid rgba(255,255,255,0.6);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 180ms, filter 180ms;
+}
+.socials a img{ width:28px; height:28px; }
+.socials a:hover{ transform: scale(1.08); filter: drop-shadow(0 6px 18px rgba(0,0,0,0.18)); }
+
+/* Responsive tweaks */
+@media (max-width:600px){
+  .navbar ul{ gap: 8px; padding: 0 8px; flex-wrap:wrap; }
+  .header-title h1{ font-size:1.5rem; }
+}
